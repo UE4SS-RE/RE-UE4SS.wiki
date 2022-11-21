@@ -16,4 +16,7 @@ The folder structure in each game folder is the same as the regular UE4SS struct
 [Borderlands 3](https://github.com/UE4SS-RE/RE-UE4SS/files/9932941/Borderlands.3.zip)
 
 
+[Final Fantasy 7 Remake](https://github.com/UE4SS-RE/RE-UE4SS/files/10053322/Final.Fantasy.7.Remake.zip)
+
+
 [Walking Dead Saints & Sinners](https://github.com/UE4SS-RE/RE-UE4SS/files/9932942/Walking.Dead.Saints.Sinners.zip)
