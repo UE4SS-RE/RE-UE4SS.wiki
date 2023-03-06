@@ -12,6 +12,8 @@ The folder structure in each game folder is the same as the regular UE4SS struct
 
 [The Outer Worlds](https://github.com/UE4SS-RE/RE-UE4SS/files/9932940/The.Outer.Worlds.zip)
 
+[Returnal](https://github.com/UE4SS-RE/RE-UE4SS/tree/Release/CustomGameConfigs/Returnal/)
+
 
 [Borderlands 3](https://github.com/UE4SS-RE/RE-UE4SS/files/9932941/Borderlands.3.zip)
 
