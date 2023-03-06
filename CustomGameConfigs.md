@@ -20,3 +20,12 @@ The folder structure in each game folder is the same as the regular UE4SS struct
 
 
 [Walking Dead Saints & Sinners](https://github.com/UE4SS-RE/RE-UE4SS/files/9932942/Walking.Dead.Saints.Sinners.zip)
+
+
+[Fuser](https://github.com/UE4SS-RE/RE-UE4SS/tree/Release/CustomGameConfigs/Fuser)
+
+[Ghost Wire Tokyo](https://github.com/UE4SS-RE/RE-UE4SS/tree/Release/CustomGameConfigs/Ghost%20Wire%20Tokyo)
+
+[Like a Dragon Ishin!](https://github.com/UE4SS-RE/RE-UE4SS/tree/Release/CustomGameConfigs/Like%20a%20Dragon%20Ishin!)
+
+[Star Wars Jedi Fallen Order](https://github.com/UE4SS-RE/RE-UE4SS/tree/Release/CustomGameConfigs/Star%20Wars%20Jedi%20Fallen%20Order)
